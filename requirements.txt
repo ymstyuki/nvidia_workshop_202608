@@ -1,0 +1,11 @@
+chromadb
+openai
+datasets
+ragas
+tiktoken
+python-dotenv
+langgraph
+langchain-core
+langchain-openai
+pandas
+matplotlib

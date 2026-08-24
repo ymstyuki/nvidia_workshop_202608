@@ -1,0 +1,19 @@
+preset:
+  name: openai-embeddings
+  description: "Allow OpenAI Embeddings API"
+
+network_policies:
+  openai_embeddings:
+    name: openai_embeddings
+    endpoints:
+      - host: api.openai.com
+        port: 443
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow: { method: POST, path: "/v1/embeddings" }
+          - allow: { method: GET, path: "/v1/models" }
+    binaries:
+      - { path: /usr/bin/curl }
+      - { path: /sandbox/.hermes/workspace/project/.venv/bin/python }
+      - { path: /usr/bin/python3.13 }

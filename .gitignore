@@ -1,0 +1,17 @@
+.env
+.venv/
+.DS_Store
+__pycache__/
+
+data/raw/**
+!data/raw/.gitkeep
+
+data/index/**
+!data/index/.gitkeep
+
+data/agent_logs/*
+!data/agent_logs/.gitkeep
+
+data/evaluation/*
+!data/evaluation/sample_questions.json
+!data/evaluation/sample_manifest.json
